@@ -145,3 +145,6 @@ GitHub: [harini8361](https://github.com/harini8361)
 ---
 
 **IntentLens AI – Building More Accessible and Inclusive Web Experiences.**</Writing
+## Project Screenshot
+
+![IntentLens AI Backend Screenshot](backend_screenshot.png)
